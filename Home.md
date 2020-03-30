@@ -110,6 +110,12 @@ If you see something like
 
 you are missing a library (in this example `-lcfitsio`), or you are linking them in the wrong order. Amend the `makefile` by changing the linker options in the line `LIB :=`.
 
+If you get an error like
+
+> undefined reference to `GOMP_parallel'
+
+you are probably linking a library that uses OpenMP, which means you should enable OpenMP functionality. In the GNU compiler this is done with the flag `-fopenmp`.
+
 If you are trying to run _gevolution_ with the `mpirun` command, you might get an error like
 
 > ./gevolution: error while loading shared libraries: libhdf5.so.101: cannot open shared object file: No such file or directory
