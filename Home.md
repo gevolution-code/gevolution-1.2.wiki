@@ -80,7 +80,7 @@ To link the _HEALPix_ C-library, amend the `makefile` of _gevolution_ as follows
 
 If you have to link the FITS file subroutine C-library, make the linker aware of it by adding `-lcfitsio` after `-lchealpix` (linking in the right order).
 
-To test the _HEALPix_ functionality, simply run the example `settings.ini`. The output should contain five `.map` files, `lcdm_lightcone_0113_phi.map` to `lcdm_lightcone_0117_phi.map`.
+To test the _HEALPix_ functionality, simply run the example `settings.ini`. The output should contain eight `.map` files, `lcdm_lightcone0_0115_phi.map` to `lcdm_lightcone0_0117_phi.map` (the full-sky light cone) and `lcdm_lightcone1_0112_phi.map` to `lcdm_lightcone1_0116_phi.map` (the pencil beam).
 
 The tool _lcmap_ additionally requires some _HEALPix_ C++ support. The required library can be compiled from the _HEALPix_ source or installed with the package manager (`libhealpix-cxx-dev`). The `makefile` should be amended as follows:
 
