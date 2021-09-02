@@ -92,8 +92,6 @@ The ray tracer, _lcmap_, is compiled by typing
 
 > make lcmap
 
-You can watch [this video tutorial](https://us02web.zoom.us/rec/share/x9JHAOvRympJWZXq6l_AfLQzQsPPeaa80XUY-KdcykcAvLppuj7Tp-scfGOqk2F8?startTime=1589361150000) (recorded at the 3rd _gevolution_ users & developers meeting) for an introduction to the _LCARS_ tools _lccat_ and _lcmap_.
-
 ### Common errors
 
 Here is a list of common errors that can occur during compilation or when starting a run which are due to an incorrect setup of the environment.
