@@ -46,6 +46,10 @@ To link the library, amend the `makefile` of _gevolution_ as follows:
 
 `DGEVOLUTION  += -DHAVE_CLASS`
 
+The latest versions of _CLASS_ (at least since version 3) also use some external code which require additional headers. These are packaged with the _CLASS_ repository but the relevant paths need to be provided. This is done by amending the `makefile` of _gevolution_ as follows:
+
+`INCLUDE += -I/path/to/class/external/HyRec2020 -I/path/to/class/external/RecfastCLASS -I/path/to/class/external/heating`
+
 If your _CLASS_ library was compiled with OpenMP support enabled (this is the default in the _CLASS_ `makefile` settings, but it is not particularly useful in the context of the interface with _gevolution_) you may need to add another compiler flag in the `makefile` of _gevolution_. For the GNU compiler, this would be solved by amending
 
 `OPT := -O3 -std=c++11 -fopenmp`
